@@ -38,7 +38,7 @@ I currently lead the product ecosystems behind **Mersal**, **Masar**, and **Bost
 | 🛡️ | **Reliability & Support** | Monitoring, backups, security hardening, maintenance and ongoing technical support. |
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,mysql,js,ts,nextjs,wordpress,linux,git,cloudflare,figma&theme=dark" alt="Technology stack" />
+  <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,py,mysql,js,ts,nextjs,wordpress,linux,git,cloudflare,figma&theme=dark" alt="Technology stack" />
 </p>
 
 ## Products I Lead
@@ -114,6 +114,26 @@ Performance is treated as a product feature, not a final checklist. MirrorORG wo
 | :--- | :--- | :--- |
 | Core Web Vitals, caching, CDN, code and database optimization | 99.9% uptime monitoring, 5-minute checks, backups and security updates | Technical SEO, analytics, UX improvements and conversion-focused delivery |
 
+## Featured: Instinct Desktop
+
+<a href="https://github.com/mashraf1997/instinct-desktop"><img src="https://raw.githubusercontent.com/mashraf1997/instinct-desktop/main/docs/screenshots/hud-recording.png" width="100%" alt="Instinct Desktop, a futuristic voice assistant HUD for Windows" /></a>
+
+**[Instinct Desktop](https://github.com/mashraf1997/instinct-desktop)** is a hands-free voice companion for the Instinct AI assistant on Telegram. Say *"hey instinct"* from anywhere on Windows: it records you, sends a voice note, and plays the answer back through a cinematic, audio-reactive HUD that lives in the tray.
+
+| | Highlights |
+| :---: | :--- |
+| 🎙️ | **Offline wake word** (Vosk), smart recording that stops when you stop talking, push-to-talk and global hotkeys |
+| ⚡ | **Replies in ~0.4 s** instead of ~4.6 s: playback streams while the file downloads, over a pre-warmed Telegram data-center connection |
+| 💬 | Voice, text, images and files in one comms log, with read-aloud in natural voices including Egyptian Arabic |
+| ⏸️ | Eight ways to stop listening (button, hotkey, tray, voice command, timers, idle sleep, quiet hours, lock screen) with the mic fully closed |
+| 🪟 | A real Windows app: per-user installer, tray, start with Windows, clean uninstall |
+
+<p>
+  <a href="https://github.com/mashraf1997/instinct-desktop/releases/latest"><img src="https://img.shields.io/badge/Download-Windows-3ee0ff?style=for-the-badge&logo=windows&logoColor=white" alt="Download Instinct Desktop for Windows" /></a>
+  <a href="https://github.com/mashraf1997/instinct-desktop"><img src="https://img.shields.io/badge/Source-GitHub-0b1f3a?style=for-the-badge&logo=github&logoColor=white" alt="Instinct Desktop source code" /></a>
+  <img src="https://img.shields.io/badge/Python-Telethon_·_Vosk_·_WebView2-0b1f3a?style=for-the-badge&logo=python&logoColor=white" alt="Built with Python, Telethon, Vosk and WebView2" />
+</p>
+
 ## Open Source
 
 Production-minded tools I've open-sourced, each drawn from a MirrorORG product. Every repo is fully tested and runs CI on every push.
@@ -124,6 +144,7 @@ Production-minded tools I've open-sourced, each drawn from a MirrorORG product. 
 | **[arabic-kit](https://github.com/mashraf1997/arabic-kit)** | `TypeScript` | Arabic toolkit: spelling-tolerant search, normalization, slugs, transliteration, digits, direction and تفقيط (number-to-words) for invoices. Powers bilingual work like **Masar**. |
 | **[hookshield](https://github.com/mashraf1997/hookshield)** | `PHP` | Standard Webhooks signing/verification with key rotation, replay protection and retrying delivery. Born from **Mersal**'s event pipeline. |
 | **[bundle-budget](https://github.com/mashraf1997/bundle-budget)** | `Node.js` | Performance budgets for build output (raw, gzip, brotli) with baselines, Markdown PR reports and CI exit codes. The guardrail behind our 95%+ PageSpeed focus. |
+| **[instinct-desktop](https://github.com/mashraf1997/instinct-desktop)** | `Python` | Windows voice assistant for Instinct on Telegram: offline wake word, streamed replies, cinematic HUD, tray app and installer. |
 
 ## Open-Source Toolkit for Small Businesses
 
@@ -154,10 +175,11 @@ Self-hosted apps for the shops, clinics, cafés, repair shops, landlords and tea
 
 ## Core Engineering Stack
 
-**Backend** — <code>PHP</code> · <code>Laravel</code> · <code>Node.js</code> · <code>Go</code> · <code>MySQL</code> · <code>REST APIs</code> · <code>Webhooks</code>  
+**Backend** — <code>PHP</code> · <code>Laravel</code> · <code>Node.js</code> · <code>Go</code> · <code>Python</code> · <code>MySQL</code> · <code>REST APIs</code> · <code>Webhooks</code>  
+**Desktop** — <code>Windows apps</code> · <code>WebView2</code> · <code>PyInstaller</code> · <code>Speech &amp; audio</code>  
 **Frontend** — <code>JavaScript</code> · <code>TypeScript</code> · <code>Next.js</code> · <code>HTML5</code> · <code>CSS3</code>  
 **Platforms** — <code>WordPress</code> · <code>WooCommerce</code> · <code>Linux</code> · <code>Git</code> · <code>Cloudflare</code>  
-**Product Systems** — <code>AI Integrations</code> · <code>Automation</code> · <code>Email Infrastructure</code> · <code>Omnichannel Messaging</code>
+**Product Systems** — <code>AI Integrations</code> · <code>Voice Assistants</code> · <code>Automation</code> · <code>Email Infrastructure</code> · <code>Omnichannel Messaging</code>
 
 ## Let’s Build Something Valuable
 
